@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3주차 실습예제</title>
+</head>
+<br>
+    <h1 id="#top">리스트 만들기</h1>
+    <ol type="1" start="1">
+        <li>선물용</li>
+        <li>자기용</li>
+        <li type="A">친구용</li>
+    </ol>
+    <ol>
+        <li>물을 넣는다</li>
+        <li>라면을 넣는다</li>
+        <li>스프를 넣는다</li>
+        <li>3분 끓인다</li>
+        <ul>
+            <li>계란 추가</li>
+            <li>떡추가</li>
+            <li>파추가</li>
+        </ul>
+        <li>그릇에 추가</li>
+    </ol>
+    <dl>
+        <dt><strong>에지</strong></dt>
+        <dd>마이크로소프트사</dd>
+        <dd>가장많이 사용됨</dd>
+        <dt><strong>파이어폭스</strong></dt>
+        <dd>모질라</dd>
+        <dt><strong>크롬</strong></dt>
+        <dd>구글</dd>
+        <dd>디버깅에 많이 사용</dd>
+    </dl>
+    <hr>
+    <h3 id="#maketable">기본구조를 가진 표</h3>
+    <table border="1">
+        <caption>성적</caption>
+        <thead>
+            <tbody>
+                <th>이름</th>
+                <th>html</th>
+                <th>css</th>
+            </tbody>
+            <tr>
+                <td>황기태</td>
+                <td rowspan="2">80</td>
+                <td>70</td>
+            </tr>
+            <tr>
+                <td>김영희</td>
+                <td>50</td>
+            </tr>
+            <tr>
+                <td>방서윤</td>
+                <td>100</td>
+                <td>100</td>
+            </tr>
+            <tfoot>
+                <tr>
+                    <th>합</th>
+                    <th>270</th>
+                    <th>220</th>
+                </tr>
+                <tr>
+                    <td colspan="3">&nbsp;</td>
+                </tr>
+                <tr>
+                    <td>><img src="media/apple.png" alt="사과"></td>
+                    <td>><img src="media/banana.png" alt="바나나"></td>
+                    <td>><img src="media/mango.png" alt="망고"></td>
+                </tr>
+            </tfoot>
+        </thead>
+    </table>
+    
+    <hr>
+    <h3>링크실습</h3>
+    <a href="week0312.html">week0312로 이동</a>
+    <br />
+    <a href="http://www.naver.com" target="_blank">
+        <img src="media/apple.png" alt="네이버로 이동" />
+    </a>
+    <br />
+    <a href="#top">맨 위로 이동</a>
+    <br />
+    <a href="#maketable">테이블로 이동</a>
+    <br />
+    <a href="media/chapter9.pdf" download>강의자료 다운로드</a>
+    <hr>
+    <video src="media/bear.mp4" controls autoplay muted></video>
+    <audio src="media/EmbraceableYou.mp3" controls></audio>
+    <hr>
+    <object width="98%" height="600" data="media/Elvis.png"></object>
+</body>
+</html>

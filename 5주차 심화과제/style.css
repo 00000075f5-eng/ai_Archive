@@ -1,0 +1,61 @@
+/* 전체 배경 및 폰트 설정 */
+body {
+    font-family: 'Malgun Gothic', sans-serif;
+    background-color: #ffffff; /* 배경색 */
+    padding: 20px;
+}
+
+/* 헤더 스타일링 */
+header {
+    text-align: center;
+    background-color: #004b93; /* 강남대학교 메인 컬러 느낌 */
+    color: white;   /* 글자색 */
+    border-radius: 10px 10px 0 0;    /* 상단모서리 둥글게 */
+    padding: 20px;  /*안쪽 여백*/
+    margin-bottom: 20px;    /*헤더 밑 여백*/
+}
+
+/* 섹션 스타일링 (강의자료 박스 모델 활용) */
+section {
+    background-color: #dbe9fe;
+    border-radius: 8px; /*모서리 둥글게*/
+    box-shadow: 0 2px 5px #c2c2c2; /*그림자효과*/
+    border-left: 5px solid #004b93; /*왼쪽 테두리*/
+    padding: 25px;
+    margin-bottom: 20px;
+}
+legend {
+    color: white;               /* 글자 색상 */
+    background-color: #004b93;  /* 배경 색상 */
+    padding: 10px;         /* 안쪽 여백 */
+    border-radius: 20px; 
+}            /* 둥근 모서리 */
+
+/* 텍스트 입력창 스타일링 */
+input[type="number"],
+input[type="tel"],
+input[type="email"],
+input[type="date"],
+textarea {
+    padding: 8px;
+    border: 1px none;
+    border-radius: 4px;
+    margin-top: 5px;
+}
+
+input[type="image"] {   
+    margin: 0 10px;
+    transition: transform 0.2s; /* 마우스 오버 효과 */
+}
+
+input[type="image"]:hover {
+    transform: scale(1.1);
+}
+
+/* 푸터 스타일 */
+footer {
+    text-align: center;
+    font-size: 0.9em;
+    color: #777;
+    margin-top: 30px;
+}

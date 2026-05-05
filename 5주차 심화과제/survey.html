@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>심화과제2 - 설문지</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>설문지</h1>
+        <p>소프트웨어 기술 교육에 대한 의견을 듣습니다. 많은 참여 부탁드립니다. [cite: 13]</p>
+    </header>
+
+    <form action="#" method="post">
+        <section>
+            <h2>기본 정보 [cite: 14]</h2>
+            <div class="form-group">
+                <label>학년 [cite: 15]</label>
+                <input type="radio" name="grade" id="g1" value="1" checked> <label for="g1">1학년</label>
+                <input type="radio" name="grade" id="g2" value="2"> <label for="g2">2학년</label>
+                <input type="radio" name="grade" id="g3" value="3"> <label for="g3">3학년</label>
+                <input type="radio" name="grade" id="g4" value="4"> <label for="g4">4학년</label>
+            </div>
+
+            <div class="form-group">
+                <label>성별 [cite: 17]</label>
+                <input type="radio" name="gender" id="male" value="male" checked> <label for="male">남</label>
+                <input type="radio" name="gender" id="female" value="female"> <label for="female">여</label>
+            </div>
+
+            <div class="form-group">
+                <label for="age">나이(20~30) [cite: 19]</label>
+                <input type="number" name="age" id="age" min="20" max="30" step="1" required> 세 [cite: 21]
+            </div>
+
+            <div class="form-group">
+                <label for="birth">생년월일 [cite: 23]</label>
+                <input type="date" name="birthdate" id="birth" required>
+            </div>
+        </section>
+
+        <section>
+            <h2>추가 정보 [cite: 34]</h2>
+            <div class="form-group">
+                <label>교육 만족도 [cite: 25]</label>
+                <span>매우 불만족 [cite: 26]</span>
+                <input type="range" name="satisfaction" min="1" max="5" list="tickmarks">
+                <span>매우 만족 [cite: 29]</span>
+                <datalist id="tickmarks">
+                    <option value="1"></option>
+                    <option value="2"></option>
+                    <option value="3"></option>
+                    <option value="4"></option>
+                    <option value="5"></option>
+                </datalist>
+            </div>
+
+            <div class="form-group">
+                <label for="tel">*연락처 [cite: 35]</label>
+                <input type="tel" name="phone" id="tel" placeholder="010-1234-5678" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">*이메일 [cite: 36]</label>
+                <input type="email" name="email" id="email" placeholder="example@email.com" required>
+            </div>
+
+            <div class="form-group">
+                <label>프로그래밍 경험 [cite: 38]</label>
+                <input type="radio" name="experience" id="e1" value="none"> <label for="e1">없음</label>
+                <input type="radio" name="experience" id="e2" value="under-1"> <label for="e2">1년 미만</label>
+                <input type="radio" name="experience" id="e3" value="1-3"> <label for="e3">1~3년</label>
+                <input type="radio" name="experience" id="e4" value="over-3"> <label for="e4">3년 이상</label>
+            </div>
+
+            <div class="form-group">
+                <label>사용 언어 [cite: 40]</label>
+                <input type="checkbox" name="lang" id="l1" value="Python"> <label for="l1">Python</label>
+                <input type="checkbox" name="lang" id="l2" value="Java"> <label for="l2">Java</label>
+                <input type="checkbox" name="lang" id="l3" value="C++"> <label for="l3">C++</label>
+                <input type="checkbox" name="lang" id="l4" value="JavaScript"> <label for="l4">JavaScript</label>
+                <input type="checkbox" name="lang" id="l5" value="Kotlin"> <label for="l5">Kotlin</label>
+            </div>
+
+            <div class="form-group">
+                <label for="msg">남기고 싶은 말 [cite: 43]</label><br>
+                <textarea id="msg" name="comments" rows="5" cols="50" placeholder="의견을 자유롭게 남겨주세요 [cite: 45]"></textarea>
+            </div>
+        </section>
+
+        <div class="button-area">
+            <input type="image" src="submit.gif" alt="제출하기" width="50">
+            <input type="image" src="reset.gif" alt="초기화" width="50">
+        </div>
+    </form>
+
+    <footer>
+        <hr>
+        <p>Copyright 2026 by Kangnam [cite: 48]</p>
+    </footer>
+
+</body>
+</html>

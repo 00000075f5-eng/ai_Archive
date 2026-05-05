@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    </form>
+<h3>홈제어 시스템-온도조절</h3>
+<hr>
+<form>
+    지속시간(0.0~10.0시간):
+    <input type="number" min="0.0" max="10.0" step="0.5"><br><br>
+    온도설정 :10&deg;<input type="range"min="10" max="30" list="temp">30&deg;
+    <datalist id="temp">
+        <option value="12"></option>
+        <option value="20"></option>
+        <option value="28"></option>
+    </datalist>
+</form>
+<hr>
+<form>
+    <label for="userpassword">암호입력</label>
+    <input id="userpassword" type="password" required><br>
+    <button type="submit">제출</button>
+</form>
+<hr>
+<form>
+    <fieldset>
+        <legend>개인정보 입력</legend>
+        이메일 : <input type="email" placeholder="id@host" required><br>
+        홈페이지 : <input type="url" placeholder="http://"><br>
+        전화번호 : <input type="tel" placeholder="010-1234-5678">
+        <input type="submit" value="확인"><br>
+    </fieldset>
+    <small>>질문 : tel. 010-1111-1111</small>
+    <hr>
+    검색어 : <input type="search" placeholder="검색어">
+    <input type="button" value="검색">
+</form>
+<hr>
+<form>
+    <input type="file" accept="image/jpg,image/gif">
+</form>
+</body>
+</html>

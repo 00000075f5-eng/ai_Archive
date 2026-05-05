@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>시맨틱태그</h3>
+    난이도<meter value="0.2" min="0" max="1.0" low="0.3" high="0.9">80%</meter>
+    자료업로딩(20%)<progress value="20" max="100"></progress>
+<hr>
+<form>
+이름 : <input type="text" placeholder="이름 입력"><br>
+암호 : <input type="password" placeholder="암호 입력"><br>
+자소서 : <textarea cols="20" rows="5" placeholder="이곳에 자기소개서 작성"></textarea>
+</form>
+<hr>
+<form>
+    질문:<input type="submit" value="전송">
+        <input type="reset" value="초기화">
+        <br>
+        <button type="button">
+            이미지버튼<img src="media/button.png" alt="버튼">
+        </button>
+<hr>
+<h3>먹고싶은 것 모두체크</h3>
+<input type="checkbox" name="menu" value="1">짜장면
+<input type="checkbox" name="menu" value="1" checked>짬뽕
+<input type="checkbox" name="menu" value="1">탕수육
+
+<h3>먹고 싶은 것 하나만 선택</h3>
+<label>
+    <input type="radio" name="china" value="1">
+    짜장면<img src="media/jajang.png"><br>
+</label>
+<label>
+    <input type="radio" name="china" value="2">
+    짬뽕<img src="media/jjambbong.png"><br>
+</label> 
+<label>
+    <input type="radio" name="china " value="3">
+    탕수육<img src="media/tangsuyuk.png"><br>
+</label>
+<hr>
+상품선택:<select name="product" multiple>
+            <option value="s3">상품1</option>
+            <option value="s5" selected>상품2</option>
+            <option value="f3">상품3</option>
+            <option value="f5">상품4</option>
+        </select>
+<hr>
+<p>
+    브라우저 선택: <input type="text" list="browser" name="browser">
+    <datalist id="browser">
+        <option value="크롬"></option>
+        <option value="사파리"></option>
+        <option value="엣지"></option>
+    </datalist>
+</p>
+    <label for="color_select">색선택</label>
+    <input type="color" value="#00BFFF" id="color_select" />
+    <p>
+        날짜/시간 선택: <input type="datetime-local" />
+</p>
+</form>
+<h3>홈제어 시스템-온도조절</h3>
+<hr>
+<form>
+    지속시간(0.0~10.0시간):
+    <input type="number" min="0.0" max="10.0" step="0.5"><br><br>
+    온도설정 :10&deg;<input type="range"min="10" max="30" list="temp">30&deg;
+    <datalist id="temp">
+        <option value="12"></option>
+        <option value="20"></option>
+        <option value="28"></option>
+    </datalist>
+</form>
+<hr>
+<form>
+    <label for="userpassword">암호입력</label>
+    <input id="userpassword" type="password" required><br>
+    <button type="submit">제출</button>
+</form>
+<hr>
+<form>
+    <fieldset>
+        <legend>개인정보 입력</legend>
+        이메일 : <input type="email" placeholder="id@host" required><br>
+        홈페이지 : <input type="url" placeholder="http://"><br>
+        전화번호 : <input type="tel" placeholder="010-1234-5678">
+        <input type="submit" value="확인"><br>
+    </fieldset>
+    <small>>질문 : tel. 010-1111-1111</small>
+    <hr>
+    검색어 : <input type="search" placeholder="검색어">
+    <input type="button" value="검색">
+</form>
+<hr>
+<form>
+    <input type="file" accept="image/jpg,image/gif">
+</form>
+</body>
+</html>

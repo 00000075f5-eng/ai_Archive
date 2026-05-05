@@ -1,0 +1,85 @@
+/* 전체 배경 및 폰트 설정 */
+body {
+    font-family: 'Malgun Gothic', sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* 헤더 스타일링 */
+header {
+    text-align: center;
+    background-color: #004b93; /* 강남대학교 메인 컬러 느낌 */
+    color: white;
+    padding: 20px;
+    border-radius: 10px 10px 0 0;
+    margin-bottom: 20px;
+}
+
+/* 섹션 스타일링 (강의자료 박스 모델 활용) */
+section {
+    background-color: white;
+    margin-bottom: 20px;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    border-left: 5px solid #004b93;
+}
+
+h2 {
+    color: #004b93;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+/* 입력 그룹 간격 조절 */
+.form-group {
+    margin: 15px 0;
+}
+
+/* 라벨 스타일 강조 */
+label {
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+/* 텍스트 입력창 스타일링 */
+input[type="number"],
+input[type="tel"],
+input[type="email"],
+input[type="date"],
+textarea {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-top: 5px;
+}
+
+/* 텍스트 영역 가로 너비 맞춤 */
+textarea {
+    width: 95%;
+}
+
+/* 버튼 영역 중앙 정렬 */
+.button-area {
+    text-align: center;
+    padding: 20px;
+}
+
+.button-area input {
+    margin: 0 10px;
+    transition: transform 0.2s; /* 마우스 오버 효과 */
+}
+
+.button-area input:hover {
+    transform: scale(1.1);
+}
+
+/* 푸터 스타일 */
+footer {
+    text-align: center;
+    font-size: 0.9em;
+    color: #777;
+    margin-top: 30px;
+}
